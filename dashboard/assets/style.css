@@ -1,0 +1,33 @@
+body {
+    background-color: #f5f7fb;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.kpi-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.kpi-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    flex: 1;
+    min-width: 180px;
+}
+
+.kpi-card h3 {
+    color: #64748b;
+    font-size: 15px;
+    margin: 0 0 12px;
+}
+
+.kpi-card h2 {
+    color: #1e293b;
+    font-size: 28px;
+    margin: 0;
+}
